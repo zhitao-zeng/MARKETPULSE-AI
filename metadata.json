@@ -1,0 +1,5 @@
+{
+  "name": "MarketPulse AI",
+  "description": "一个实时 AI 金融分析师，利用 Google 搜索为您汇总每日美股趋势与深度分析。",
+  "requestFramePermissions": []
+}
